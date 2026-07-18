@@ -1,0 +1,33 @@
+
+> soccer-laws-app@0.1.0 dev
+> next dev --hostname 127.0.0.1 --port 3000
+
+▲ Next.js 16.1.6 (Turbopack)
+- Local:         http://127.0.0.1:3000
+- Network:       http://127.0.0.1:3000
+
+✓ Starting...
+✓ Ready in 12.8s
+○ Compiling / ...
+ GET / 200 in 8.9s (compile: 6.2s, render: 2.7s)
+ GET / 200 in 976ms (compile: 46ms, render: 931ms)
+○ Compiling /laws/[lawNumber] ...
+ GET /laws/11 200 in 14.4s (compile: 10.1s, render: 4.3s)
+ GET / 200 in 666ms (compile: 30ms, render: 636ms)
+ GET /laws/11 200 in 5.8s (compile: 124ms, render: 5.7s)
+ GET /world-cup 200 in 4.1s (compile: 2.8s, render: 1321ms)
+ GET /tools 200 in 3.6s (compile: 2.7s, render: 877ms)
+ GET / 200 in 709ms (compile: 28ms, render: 682ms)
+ GET /tools 200 in 919ms (compile: 30ms, render: 889ms)
+ GET /world-cup 200 in 2.0s (compile: 27ms, render: 2.0s)
+✓ Compiled in 1711ms
+✓ Compiled in 451ms
+ GET /world-cup 200 in 2.7s (compile: 1749ms, render: 944ms)
+✓ Compiled in 253ms
+ GET /world-cup 200 in 483ms (compile: 16ms, render: 467ms)
+ GET /tools 200 in 1968ms (compile: 854ms, render: 1114ms)
+ GET /world-cup 200 in 1406ms (compile: 18ms, render: 1388ms)
+✓ Compiled in 767ms
+ GET / 200 in 916ms (compile: 87ms, render: 829ms)
+ GET /world-cup 200 in 64s (compile: 20.0s, render: 44s)
+Terminate batch job (Y/N)? 
